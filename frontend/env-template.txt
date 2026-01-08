@@ -1,0 +1,13 @@
+# Supabase Environment Variables Template
+# Copy this content to a new file called .env.local in the frontend directory
+
+NEXT_PUBLIC_SUPABASE_URL=https://your-project-id.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key_here
+
+# Instructions:
+# 1. Go to https://supabase.com and create a new project
+# 2. In your Supabase dashboard, go to Settings > API
+# 3. Copy your Project URL and replace the URL above
+# 4. Copy your anon/public key and replace the key above
+# 5. Save as .env.local in the frontend directory
+# 6. Restart your development server with: npm run dev
