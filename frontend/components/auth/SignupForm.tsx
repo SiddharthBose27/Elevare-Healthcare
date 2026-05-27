@@ -34,6 +34,7 @@ export const SignupForm: React.FC<SignupFormProps> = ({ userType, onSuccess }) =
         lastName: formData.lastName,
         email: formData.email,
         password: formData.password,
+        confirmPassword: formData.confirmPassword,
         username: formData.username,
         userType
       });
